@@ -6,10 +6,14 @@ __pycache__/
 # DB
 backend/data.db
 *.db
+data.db
 
 # Node
 frontend/node_modules/
 frontend/dist/
+
+# Duplicate nested folder
+shortener/
 
 # OS
 .DS_Store
